@@ -71,21 +71,7 @@ Quickstart (local)
 5. Run API:
    uvicorn app.main:app --host 0.0.0.0 --port 8000
 
-API Usage
----------
-POST /analyze
-Request JSON:
-{
-  "review": "This product's battery life is incredible!"
-}
 
-Response JSON:
-{
-  "sentiment_label": "Positive",
-  "sentiment_score": 0.98,
-  "cluster_id": 2,
-  "cluster_theme": "battery / life"
-}
 
 Notes & Next Steps
 ------------------
